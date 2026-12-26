@@ -6,7 +6,7 @@
 
 ## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas** no **Instituto Federal da Paraíba (IFPB)**, em Remígio, PB. Estou sempre em busca de aprimorar minhas habilidades em programação.
+Sou estudante de **Análise e Desenvolvimento de Sistemas** no **Instituto Federal da Paraíba (IFPB)**, em Esperança, PB. Estou sempre em busca de aprimorar minhas habilidades em programação.
 
 - **Back-end:** APIs REST com Java e Spring Boot
 - **Front-end:** interfaces web com React, JavaScript, HTML e CSS
