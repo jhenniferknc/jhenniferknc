@@ -22,8 +22,8 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas** no **Instituto Feder
 ## Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jhenniferknc&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&locale=pt-br" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhenniferknc&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas"/>
+  <img height="165" src="https://raw.githubusercontent.com/jhenniferknc/jhenniferknc/output/stats.svg" alt="Estatísticas do GitHub"/>
+  <img height="165" src="https://raw.githubusercontent.com/jhenniferknc/jhenniferknc/output/top-langs.svg" alt="Linguagens mais usadas"/>
 </p>
 
 ## Contato
